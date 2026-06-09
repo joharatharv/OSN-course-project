@@ -1,0 +1,144 @@
+[2025-11-18 14:50:09] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:06:25] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:10:48] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:18:06] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: ALice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:18:57] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: ALice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:20:59] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:22:36] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:33:25] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:35:04] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:43:32] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:44:17] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:47:20] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:49:55] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:55:11] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:55:51] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:57:29] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 15:58:37] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 15:59:39] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 16:00:03] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 18:24:48] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 18:25:40] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 21:09:27] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 21:11:01] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-18 21:11:15] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-18 21:11:37] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 16:13:10] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: ALice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 16:29:19] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: ALice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:10:13] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:11:15] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:16:03] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:17:06] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:24:50] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:25:18] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:31:09] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:31:32] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:32:52] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:33:14] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:33:18] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:34:55] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:42:28] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:43:09] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:43:46] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:43:48] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:48:02] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:48:20] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:50:29] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:50:33] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:51:07] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:51:10] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:55:15] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:55:18] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:57:38] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:57:40] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:58:45] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:58:47] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 17:59:24] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 17:59:34] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 18:02:09] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 18:02:19] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-19 18:02:24] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Alice | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-19 18:02:26] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 13:57:32] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 13:57:52] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:01:40] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:01:51] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:08:25] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:08:42] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:12:56] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:13:08] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:19:29] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:19:41] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:20:36] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:20:46] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Banf | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:29:18] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:33:40] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 14:33:50] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 14:34:58] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMEY | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:09:01] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 16:13:28] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: atharv | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 16:36:25] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:36:58] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: AMey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:37:12] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:37:20] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:39:34] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:39:39] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 16:39:59] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:49:05] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 16:54:57] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 16:54:57] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 16:55:28] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 17:03:18] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:08:56] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 17:13:23] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:18:42] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 17:18:45] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:22:53] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: Amey | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 17:24:29] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: help | Op: DISCONNECT | File: N/A | Result: Client disconnected
+[2025-11-22 17:26:32] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: A | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:35:55] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:41:45] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:49:27] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 17:59:28] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 18:03:16] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 18:49:51] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:00:44] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:04:00] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:05:20] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:12:17] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: LIST | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:12:31] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:17:11] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:19:30] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:20:51] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:21:25] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:23:37] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:24:37] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:25:56] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:28:05] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:29:42] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:32:16] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:35:34] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:36:46] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:42:47] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:43:55] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:49:04] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 19:49:55] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: B | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:19:17] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:21:54] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:23:26] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:23:49] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: system | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:58:59] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 22:59:47] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:00:12] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:05:43] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:07:29] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:08:44] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:10:46] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:10:56] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: alice | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:11:08] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: system | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:11:24] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:11:46] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: system | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:12:13] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:39:24] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: system | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:39:57] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: bob | Op: CONNECT | File: N/A | Result: Connected to Name Server
+[2025-11-22 23:40:10] [CLIENT] [INFO] Client: 127.0.0.1:8083 | User: system | Op: CONNECT | File: N/A | Result: Connected to Name Server
